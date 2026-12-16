@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# Replace the reserved placeholder domain in js/main.js and sitemap.xml before launch.
+Sitemap: https://replace-with-official-domain.invalid/sitemap.xml
