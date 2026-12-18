@@ -1,9 +1,9 @@
 (() => {
   const items = [
-    { id:'dompetku', unit:'Neyva Digital', category:'digital', title:'DompetKu', type:'OWNED PRODUCT', description:'Personal Finance Management Application.', art:'portfolio-art--finance', placeholder:'PRODUCT SCREENSHOT PLACEHOLDER', asset:'dompetkuScreenshot' },
-    { id:'sora-platform', unit:'Neyva Digital', category:'digital', title:'Sora Photobooth Platform', type:'OWNED PRODUCT', description:'Photobooth Management Platform.', art:'portfolio-art--platform', placeholder:'PRODUCT SCREENSHOT PLACEHOLDER', asset:'soraPlatformScreenshot' },
+    { id:'dompetku', unit:'Neyva Digital', category:'digital', title:'DompetKu', type:'DIGITAL PRODUCT / NEYVA DIGITAL', description:'A personal finance management application developed by Neyva Digital as a Neyva Horizon owned product.', art:'portfolio-art--finance', placeholder:'PRODUCT SCREENSHOT PLACEHOLDER', asset:'dompetkuScreenshot' },
+    { id:'sora-platform', unit:'Neyva Digital', category:'digital', title:'Sora Photobooth Platform', type:'TECHNOLOGY PLATFORM / SORA PHOTOBOOTH', description:'An operational management platform developed by Neyva Digital to support Sora Photobooth.', art:'portfolio-art--platform', placeholder:'PRODUCT SCREENSHOT PLACEHOLDER', asset:'soraPlatformScreenshot' },
     { id:'sora-experiences', unit:'Sora Photobooth', category:'sora', title:'Photobooth Experiences', type:'PORTFOLIO PLACEHOLDER', description:'Placeholder for photobooth experience work. No event imagery or specific client project has been supplied.', art:'portfolio-art--sora', placeholder:'EVENT IMAGE PLACEHOLDER', asset:'soraExperience01' },
-    { id:'neyva-visual', unit:'Neyva Visual', category:'visual', title:'Photography Portfolio', type:'PHOTOGRAPHY PORTFOLIO', description:'Architecture and street photography by Neyva Visual.', art:'portfolio-art--visual', placeholder:'PORTFOLIO IMAGE PLACEHOLDER', asset:'neyvaVisual01' }
+    { id:'neyva-visual', unit:'Neyva Visual', category:'visual', title:'Photography Portfolio', type:'PHOTOGRAPHY / NEYVA VISUAL', description:'A collection featuring architecture and street photography from Neyva Visual.', art:'portfolio-art--visual', placeholder:'PORTFOLIO IMAGE PLACEHOLDER', asset:'neyvaVisual01' }
   ];
 
   const grid = document.querySelector('#portfolio-grid');
